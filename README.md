@@ -8,7 +8,7 @@ Live site: https://bike-builder-app-tjbmq.ondigitalocean.app/
 
 - 15 part categories, from Frame to Brake Rotor
 - Pick one part per category; each pick is remembered
-- Seatpost diameter compatibility check: green when the frame and seatpost match, red when they don't
+- Interfacing parts compatibility check
 - All part data lives in `app/builder/parts.json` — adding a part means editing one file
 
 ## Tech stack
