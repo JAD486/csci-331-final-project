@@ -2,7 +2,7 @@
 
 Bike Builder — pick parts for a bike and check if they fit.
 
-Live site: https://ljb52.github.io/csci-331-final-project/
+Live site: https://bike-builder-app-tjbmq.ondigitalocean.app/
 
 ## Features
 
