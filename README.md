@@ -15,7 +15,7 @@ Live site: https://ljb52.github.io/csci-331-final-project/
 
 - Next.js 16 (App Router, client components)
 - CSS modules, no backend
-- Deployed to GitHub Pages via static export (served from the `docs/` folder)
+- Deployed to DigitalOcean via static export (served from the `docs/` folder)
 
 ## Run locally
 
